@@ -1,16 +1,22 @@
-import React from 'react'
+import React from "react";
+import annaImage from "../assets/Annamalai.png";
 
 export default function Hero() {
   return (
     <section className="hero" id="about">
       <div className="hero-inner">
         <div className="hero-content">
-          <div className="hero-badge">Technical Lead | Full-Stack Developer</div>
+          <div className="hero-badge">
+            Technical Lead | Full-Stack Developer
+          </div>
           <h1>Building Enterprise-Grade Solutions</h1>
           <p className="lead">
-            I'm a results-driven Technical Lead with 8+ years of proven expertise in Java, React, and microservices architecture. 
-            I've led cross-functional teams, delivered 20+ features, and improved system reliability by 30% at leading tech companies.
-            I transform complex requirements into scalable, maintainable solutions that drive business impact.
+            I'm a results-driven Technical Lead with 8+ years of proven
+            expertise in Java, React, and microservices architecture. I've led
+            cross-functional teams, delivered 20+ features, and improved system
+            reliability by 30% at leading tech companies. I transform complex
+            requirements into scalable, maintainable solutions that drive
+            business impact.
           </p>
 
           <div className="hero-stats">
@@ -33,8 +39,12 @@ export default function Hero() {
           </div>
 
           <div className="contact-summary">
-            <a href="mailto:hasanmalai96@gmail.com" className="button primary">Get In Touch</a>
-            <a href="tel:+919489335472" className="button">Call Me</a>
+            <a href="mailto:hasanmalai96@gmail.com" className="button primary">
+              Get In Touch
+            </a>
+            <a href="tel:+919489335472" className="button">
+              Call Me
+            </a>
           </div>
 
           <div className="contact-info">
@@ -45,9 +55,13 @@ export default function Hero() {
         </div>
 
         <div className="hero-image-container">
-          <img src="/Annamalai.png" alt="Annamalai Venugopal" className="hero-image" />
+          <img
+            src={annaImage}
+            alt="Annamalai Venugopal"
+            className="hero-image"
+          />
         </div>
       </div>
     </section>
-  )
+  );
 }
