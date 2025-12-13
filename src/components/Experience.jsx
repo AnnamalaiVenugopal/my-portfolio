@@ -2,39 +2,42 @@ import React from 'react'
 
 const experiences = [
   {
-    role: 'Technical Lead',
-    company: 'Wipro India, Chennai',
+    role: 'Technical Lead – Backend Engineering',
+    company: 'Wipro Technologies, Chennai',
     period: 'Aug 2024 - Present',
-    description: 'Leading enterprise platform development and innovation',
+    description: 'Leading backend development for enterprise-scale platforms',
     bullets: [
-      '🚀 Led enhancement and maintenance for a microservices-based enterprise platform serving thousands of users worldwide',
-      '✨ Delivered 20+ feature enhancements and resolved 50+ critical bugs, achieving 30% improvement in system reliability',
-      '🤝 Coordinated cross-functional teams across multiple time zones for seamless integration and zero-downtime deployments',
-      '📈 Mentored junior developers and established best practices in code quality and architecture'
+      'Led design, enhancement, and maintenance of Java Spring Boot microservices powering an enterprise platform used by thousands of users',
+      'Built and optimized RESTful APIs with focus on performance, scalability, reliability, and fault tolerance',
+      'Delivered 20+ backend feature enhancements and resolved 50+ critical production issues, improving system reliability by 30%',
+      'Worked closely with cross-functional teams to ensure smooth releases, zero-downtime deployments, and production stability',
+      'Enforced clean code practices, SOLID principles, and backend architecture standards across services'
     ]
   },
   {
-    role: 'Senior Consultant',
-    company: 'Capgemini India, Bengaluru',
+    role: 'Senior Consultant – Backend Engineer',
+    company: 'Capgemini, Bengaluru',
     period: 'Mar 2022 - Aug 2024',
-    description: 'Delivered innovative solutions for global clients',
+    description: 'Backend engineering for global enterprise clients',
     bullets: [
-      '🎯 Led Sony\'s Digibot project - a customer support chatbot with dual UIs (Angular admin + React customer interface) serving 10k+ users',
-      '🌍 Collaborated directly with Japanese clients to understand requirements and deliver culturally-tailored solutions',
-      '⚡ Implemented CI/CD pipelines with Jenkins and Docker, reducing deployment time by 40% and improving team velocity',
-      '🔧 Worked on SAP SuccessFactors platform, fixing critical bugs affecting HR operations for enterprise clients'
+      'Developed and enhanced backend services using Java, Spring Boot, and REST APIs for enterprise-scale applications',
+      'Key contributor to Sony DigiBot platform, designing backend systems supporting high concurrent user traffic',
+      'Collaborated directly with international (Japanese) stakeholders to translate business requirements into backend solutions',
+      'Implemented CI/CD pipelines using Jenkins and Docker, reducing deployment time by 40% and improving release reliability',
+      'Focused on backend performance tuning, stability, and production issue resolution'
     ]
   },
   {
-    role: 'Associate Software Developer → Senior Associate',
+    role: 'Senior Associate Software Engineer',
     company: 'Exterro R&D, Coimbatore',
     period: 'May 2017 - Feb 2022',
-    description: 'Built core modules for litigation management platform',
+    description: 'Backend development for data-intensive enterprise platforms',
     bullets: [
-      '📚 Architected ECA/Collections and ESI Vault modules - enabling attorneys to manage 100k+ legal documents efficiently',
-      '🔍 Developed Smart Review using ML techniques to intelligently cluster and categorize files, improving review efficiency by 35%',
-      '🏗️ Led migration of legacy systems to microservices architecture, improving scalability and system performance',
-      '🐛 Resolved critical production issues ensuring 99.9% uptime for legal teams relying on the platform'
+      'Developed Java-based backend modules for litigation, compliance, and document management platforms',
+      'Built backend services handling large-scale file processing, search, filtering, and production workflows',
+      'Played a key role in migrating legacy monolithic systems to microservices architecture',
+      'Integrated backend services with SQL Server, MongoDB, Cassandra, and Redis',
+      'Resolved critical production issues and supported high-availability systems with 99.9% uptime'
     ]
   }
 ]
@@ -42,7 +45,7 @@ const experiences = [
 export default function Experience() {
   return (
     <section id="experience" className="section experience">
-      <h2>💼 Professional Experience</h2>
+      <h2>Professional Experience</h2>
       <div className="experience-list">
         {experiences.map((e, idx) => (
           <div className="experience-item" key={idx}>
